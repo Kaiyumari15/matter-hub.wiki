@@ -31,3 +31,9 @@ Here is my finished PowerShell line; `universal-silabs-flasher --device COM5 fla
 When I ran this it complained of cross-flashing. Which I learned is when you change a firmware on a device to one that has a significantly different purpose or structure, and basically the tool is warning me to check I'm not making a mistake. I added the `--allow-cross-flashing` flag and ran the command again. Also worth noting I didn't add the `--boot-loader-reset` argument as it says in the readme because I have already reset it using the physical button on the PCB, and I didn't have to define the baud rate as it defaults to 115200 which is correct for my dongle.
 
 I actually faced some more problems here. The command kept failing saying it was not in boot mode. Using a loop in my terminal to run the `probe` command I found that my dongle seemed to only be in boot mode while I kept holding the boot button on the PCB. This was probably what was causing problems the first time around.
+
+## Verifying my success
+
+I verified the dongle was flashed successfully by running the `probe` command after the flash. This is because otherwise I would be fighting two unknowns when trying to prove the Dongle works with the RaspberyPi
+
+<img width="1695" height="369" alt="image" src="https://github.com/user-attachments/assets/2a62c414-498d-4e5f-b1fe-a8e22033418c" />
