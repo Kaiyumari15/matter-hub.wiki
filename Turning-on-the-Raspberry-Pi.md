@@ -8,7 +8,6 @@ Host callumsraspberrypi
     HostName callumsraspberrypi.local
     User callumt
     IdentityFile ~/.ssh/id_ed25519
-
 ```
 
 The `IdentityFile` is the path to the key I generated when I was [setting up the RPI](https://github.com/Kaiyumari15/matter-hub/wiki/Setting-up-the-Raspberry-Pi), and the other setting were also configured at that stage.
