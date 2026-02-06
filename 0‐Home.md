@@ -8,6 +8,7 @@ In chronological order
 4. [Setting up the Sonoff Dongle](https://github.com/Kaiyumari15/matter-hub/wiki/Setting-up-the-Sonoff-Dongle)
 5. [Turning on the Raspberry Pi](https://github.com/Kaiyumari15/matter-hub/wiki/Turning-on-the-Raspberry-Pi)
 6. [Transferring my build to the Raspberry Pi](https://github.com/Kaiyumari15/matter-hub/wiki/Transferring-my-program-to-the-RPi)
+7. [Running my software](https://github.com/Kaiyumari15/matter-hub/wiki/Running-my-software)
 
 
 ## Project Introduction
