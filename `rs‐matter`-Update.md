@@ -1,6 +1,6 @@
 # The issue
 
-**`rs-matter` is not currently in a usable state for my project**. It is mainly being developed for use in devices, not controllers. I have looked for Rust alternative and only found `matc`, a more community driven Rust implementation of Matter, aimed for use with controllers. However this is also much too early in development. I wouldn't even be able to get what I have working using `chip-tool`.
+**`rs-matter` is not currently in a usable state for my project**. It is mainly being developed for use in devices, not controllers. I have looked for Rust alternatives and only found `matc`, a more community driven Rust implementation of Matter, aimed for use with controllers. However this is also much too early in development. I wouldn't even be able to get what I currently have working with `chip-tool` working with this system.
 
 # The plan
 
